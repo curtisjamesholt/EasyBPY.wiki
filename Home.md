@@ -17,3 +17,23 @@ In Windows, this will be found in your user profile’s AppData folder:
 Changes made to the module will be kept in the _changelog.txt_ file.
 
 A list of all functions currently available, as well as contributors to the project, can be found in the _info.txt_ file.
+
+## Directory
+* [3D Cursor, Pivots and Origins](https://github.com/curtisjamesholt/EasyBPY/wiki/3D-Cursor,-Pivots-and-Origins)
+* [Animation and Keyframes](https://github.com/curtisjamesholt/EasyBPY/wiki/Animation-and-Keyframes)
+* [Collections](https://github.com/curtisjamesholt/EasyBPY/wiki/Collections)
+* [Materials](https://github.com/curtisjamesholt/EasyBPY/wiki/Materials)
+* [Meshes](https://github.com/curtisjamesholt/EasyBPY/wiki/Meshes)
+* [Miscellaneous](https://github.com/curtisjamesholt/EasyBPY/wiki/Miscellaneous)
+* [Modes](https://github.com/curtisjamesholt/EasyBPY/wiki/Modes)
+* [Modifiers](https://github.com/curtisjamesholt/EasyBPY/wiki/Modifiers)
+* [Nodes](https://github.com/curtisjamesholt/EasyBPY/wiki/Nodes)
+* [Objects](https://github.com/curtisjamesholt/EasyBPY/wiki/Objects)
+* [Physics](https://github.com/curtisjamesholt/EasyBPY/wiki/Physics)
+* [Render Settings](https://github.com/curtisjamesholt/EasyBPY/wiki/Render-Settings)
+* [Scenes](https://github.com/curtisjamesholt/EasyBPY/wiki/Scenes)
+* [Text Files](https://github.com/curtisjamesholt/EasyBPY/wiki/Text-Files)
+* [Textures](https://github.com/curtisjamesholt/EasyBPY/wiki/Textures)
+* [Transformations](https://github.com/curtisjamesholt/EasyBPY/wiki/Transformations)
+* [Vertex Groups](https://github.com/curtisjamesholt/EasyBPY/wiki/Vertex-Groups)
+* [Visibility](https://github.com/curtisjamesholt/EasyBPY/wiki/Visibility)
