@@ -1,4 +1,5 @@
 # Collections
+[ needs improvement ]
 ### create_collection(name)
 
 ### delete_collection(name, delete_objects)
