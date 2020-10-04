@@ -248,3 +248,18 @@ Creates and returns a text object.
 
 Convenience functions:
 * create_text()
+
+***
+
+## Shading
+### shade_object_smooth(ref)
+
+Convenience functions:
+* shade_smooth(ref)
+
+### shade_object_flat(ref)
+
+Convenience functions:
+* shade_flat(ref)
+
+### set_smooth_angle(ref, degrees)
