@@ -1,7 +1,5 @@
 # Objects
 
-[ incomplete ]
-
 ## Selection and Object Management
 ### create_object(name, col)
 Created an empty object with the appropriate `name`. If `col` is provided, it will link the new object to that collection, otherwise it will link it to the active collection. Returns a reference to the newly created object.
@@ -124,3 +122,102 @@ The equivalent of calling `bpy.ops.object.select_by_type(type='SPEAKER')`.
 
 ### select_all_light_probes()
 The equivalent of calling `bpy.ops.object.select_by_type(type='LIGHT_PROBE')`.
+
+***
+
+## Primitives - Meshes
+### create_plane()
+Creates and returns a plane object.
+
+### create_cube()
+Creates and returns a cube object.
+
+### create_circle()
+Creates and returns a circle object.
+
+### create_cylinder()
+Creates and returns a cylinder object.
+
+### create_uv_sphere()
+Creates and returns a uv-sphere object.
+
+Convenience functions:
+* create_sphere()
+
+### create_ico_sphere()
+Creates and returns an ico-sphere object.
+
+### create_cone()
+Creates and returns a cone object.
+
+### create_torus()
+Creates and returns a torus object.
+
+### create_grid()
+Creates and returns a grid object.
+
+### create_suzanne()
+Creates and returns a suzanne object.
+
+Convenience functions:
+* create_monkey()
+
+***
+
+## Primitives - Curves
+### create_bezier_curve()
+Creates and returns a bezier curve object.
+
+Convenience functions:
+* create_bezier
+
+### create_circle()
+Creates and returns a circle curve object.
+
+### create_nurbs_curve()
+Creates and returns a nurbs curve object.
+
+### create_nurbs_circle()
+Creates and returns a nurbs curve circle object.
+
+### create_nurbs_path()
+Creates and returns a nurbs curve path object.
+
+Convenience functions:
+* create_path()
+
+***
+
+## Primitives - Surface
+### create_nurbs_curve_surface()
+Creates and returns a nurbs curve surface object.
+
+Convenience functions:
+* create_curve_surface()
+
+### create_nurbs_circle_surface()
+Creates and returns a nurbs circle surface object.
+
+Convenience functions:
+* create_circle_surface()
+
+### create_nurbs_surface()
+Creates and returns a nurbs surface object.
+
+### create_nurbs_cylinder_surface
+Creates and returns a nurbs cylinder surface object.
+
+Convenience functions:
+* create_cylinder_surface
+
+### create_nurbs_sphere_surface()
+Creates and returns a nurbs sphere surface object.
+
+Convenience functions:
+* create_sphere_surface
+
+### create_nurbs_torus_surface()
+Creates and returns a nurbs torus surface object.
+
+Convenience functions:
+* create_torus_surface()
