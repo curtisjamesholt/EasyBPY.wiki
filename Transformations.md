@@ -21,3 +21,21 @@ This function is used to set or get the rotation of a provided object.
 * If both `obj` and `scale` are provided, then it will set the scale of the object to the scale provided (expects a list of 3 values for X, Y and Z).
 * If only `scale` is provided, then it will set the scale of the actively selected object (found with `active_object()`) to the provided scale.
 * If no arguments are provided, then it will get the scale of the actively selected object (found with `active_object()`).
+
+***
+
+## Applying Transformations
+### apply_location(ref)
+Applies the location of the object. The equivalent of calling `bpy.ops.object.transform_apply(location=True, rotation=False, scale=False)`.
+
+### apply_rotation(ref)
+Applies the rotation of the object. The equivalent of calling `bpy.ops.object.transform_apply(location=False, rotation=True, scale=False)`.
+
+### apply_scale(ref)
+Applies the scale of the object. The equivalent of calling `bpy.ops.object.transform_apply(location=False, rotation=False, scale=True)`.
+
+### apply_all_transforms(ref)
+Applies the location, rotation and scale of the object. The equivalent of calling `bpy.ops.object.transform_apply(location=True, rotation=True, scale=True)`.
+
+### apply_rotation_and_scale(ref)
+Applies the rotation and scale of the object. The equivalent of calling `bpy.ops.object.transform_apply(location=False, rotation=True, scale=True)`.
