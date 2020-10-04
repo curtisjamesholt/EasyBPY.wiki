@@ -66,3 +66,61 @@ Returns a true or false value depending on if the `ref` object exists.
 
 ### rename_object(obj, newname)
 Renames the `obj` object to `newname`.
+
+### get_objects_with_modifiers()
+Returns a list of all objects that have modifiers attached to them.
+
+### select_objects_with_modifiers()
+Finds all objects with modifiers and sets their selection state to true.
+
+### invert_selection()
+The equivalent of calling `bpy.ops.object.select_all(action='INVERT')`.
+
+***
+
+## Select All Types
+
+### select_all_meshes()
+The equivalent of calling `bpy.ops.object.select_by_type(type='MESH')`.
+
+### select_all_curves()
+The equivalent of calling `bpy.ops.object.select_by_type(type='CURVE')`.
+
+### select_all_surfaces()
+The equivalent of calling `bpy.ops.object.select_by_type(type='SURFACE')`.
+
+### select_all_metas()
+The equivalent of calling `bpy.ops.object.select_by_type(type='META')`.
+
+### select_all_text()
+The equivalent of calling `bpy.ops.object.select_by_type(type='FONT')`.
+
+### select_all_hair()
+The equivalent of calling `bpy.ops.object.select_by_type(type='HAIR')`.
+
+### select_all_point_clouds()
+The equivalent of calling `bpy.ops.object.select_by_type(type='POINTCLOUD')`.
+
+### select_all_volumes()
+The equivalent of calling `bpy.ops.object.select_by_type(type='VOLUME')`.
+
+### select_all_armatures()
+The equivalent of calling `bpy.ops.object.select_by_type(type='ARMATURE)`.
+
+### select_all_lattices()
+The equivalent of calling `bpy.ops.object.select_by_type(type='LATTICE')`.
+
+### select_all_empties()
+The equivalent of calling `bpy.ops.object.select_by_type(type='EMPTY')`.
+
+### select_all_grease_pencils()
+The equivalent of calling `bpy.ops.object.select_by_type(type='GPENCIL')`.
+
+### select_all_cameras()
+The equivalent of calling `bpy.ops.object.select_by_type(type='CAMERA')`.
+
+### select_all_speakers()
+The equivalent of calling `bpy.ops.object.select_by_type(type='SPEAKER')`.
+
+### select_all_light_probes()
+The equivalent of calling `bpy.ops.object.select_by_type(type='LIGHT_PROBE')`.
