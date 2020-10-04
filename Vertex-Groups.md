@@ -1,2 +1,2 @@
 # Vertex Groups
-[ todo ]
+[ waiting for functionality ]
