@@ -221,3 +221,30 @@ Creates and returns a nurbs torus surface object.
 
 Convenience functions:
 * create_torus_surface()
+
+***
+
+## Primitives - Metaball
+### create_metaball()
+Creates and returns a metaball object.
+
+### create_metaball_capsule()
+Creates and returns a metaball capsule object.
+
+### create_metaball_plane()
+Creates and returns a metaball plane object.
+
+### create_metaball_ellipsoid()
+Creates and returns a metaball ellipsoid object.
+
+### create_metaball_cube()
+Creates and returns a metaball cube object.
+
+***
+
+## Primitives - Text
+### create_text_object()
+Creates and returns a text object.
+
+Convenience functions:
+* create_text()
