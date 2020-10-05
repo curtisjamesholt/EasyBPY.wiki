@@ -19,9 +19,10 @@ Adds material `matname` to an object with `ref`
 Removes the material `matname` from the `ref` object
 
 ### remove_material(ref, matname)
+Removes the material `matname` from the `ref` object
 
 ### get_all_materials()
-Returns a list of all material in the file, provided by bpy.data.materials.
+Returns a list of all material in the file, provided by `bpy.data.materials.`
 
 ### get_materials_from_object(ref)
 Get the `ref` object (expecting a string) and return a list of all materials from it
