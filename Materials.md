@@ -7,11 +7,13 @@ Creates a material with an appropriate `name`.
 Returns a true or false value depending on if the `ref` material exists.
 
 ### delete_material(name)
+Removes material with `name`
 
 ### get_material(name)
+Get the `ref` material (expecting a string) and return a reference to it.
 
 ### add_material_to_object(ref, matname)
-
+Adds material `matname` to an object with `ref`
 ### remove_material_from_object(ref, matname)
 
 ### remove_material(ref, matname)
