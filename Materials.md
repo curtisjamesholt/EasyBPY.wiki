@@ -1,6 +1,7 @@
 # Materials
 [ needs improvement ]
 ### create_material(name)
+Creates a material with an appropriate `name`.
 
 ### material_exists(ref)
 
