@@ -128,31 +128,43 @@ Adds the smooth modifier to the `ref` object, and names it `modname`.
 Adds the corrective smooth modifier to the `ref` object, and names it `modname`.
 
 ### add_laplacian_smooth(ref, modname)
-Adds the lapalacian smooth modifier to the `ref` object, and names it `modname`.
+Adds the laplacian smooth modifier to the `ref` object, and names it `modname`.
 
 ### add_surface_deform(ref, modname)
 Adds the surface deform modifier to the `ref` object, and names it `modname`.
 
 ### add_warp(ref, modname)
+Adds the warp modifier to the `ref` object, and names it `modname`.
 
 ### add_cloth(ref, modname)
+Adds the cloth modifier to the `ref` object, and names it `modname`.
 
 ### add_collision(ref, modname)
+Adds the collision modifier to the `ref` object, and names it `modname`.
 
 ### add_dynamic_paint(ref, modname)
+Adds the dynamic paint modifier to the `ref` object, and names it `modname`.
 
 ### add_explode(ref, modname)
+Adds the explode modifier to the `ref` object, and names it `modname`.
 
 ### add_fluid(ref, modname)
+Adds the fluid modifier to the `ref` object, and names it `modname`.
 
 ### add_ocean(ref, modname)
+Adds the ocean modifier to the `ref` object, and names it `modname`.
 
 ### add_particle_instance(ref, modname)
+Adds the particle instance modifier to the `ref` object, and names it `modname`.
 
 ### add_particle_system(ref, modname)
+Adds the particle system modifier to the `ref` object, and names it `modname`.
 
 ### add_soft_body(ref, modname)
+Adds the soft body modifier to the `ref` object, and names it `modname`.
 
 ### add_surface(ref, modname)
+Adds the surface modifier to the `ref` object, and names it `modname`.
 
 ### add_simulation(ref, modname)
+Adds the simulation modifier to the `ref` object, and names it `modname`.
