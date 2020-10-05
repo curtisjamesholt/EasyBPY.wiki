@@ -11,16 +11,22 @@
 
 ## Specific Modifiers (Convenience Functions)
 ### add_data_transfer(ref, modname)
+Adds the data transfer modifier to the `ref` object, and names it `modname`.
 
 ### add_mesh_cache(ref, modname)
+Adds the mesh cache modifier to the `ref` object, and names it `modname`.
 
 ### add_mesh_sequence_cache(ref, modname)
+Adds the mesh sequence cache modifier to the `ref` object, and names it `modname`.
 
 ### add_normal_edit(ref, modname)
+Adds the normal edit modifier to the `ref` object, and names it `modname`.
 
 ### add_weighted_normal(ref, modname)
+Adds the weighted normal modifier to the `ref` object, and names it `modname`.
 
 ### add_uv_project(ref, modname)
+Adds the uv project modifier to the `ref` object, and names it `modname`.
 
 ### add_uv_warp(ref, modname)
 Adds the uv warp modifier to the `ref` object, and names it `modname`.
@@ -44,18 +50,25 @@ Adds the bevel modifier to the `ref` object, and names it `modname`.
 Adds the bevel modifier to the `ref` object, and names it `modname`.
 
 ### add_build(ref, modname)
+Adds the build modifier to the `ref` object, and names it `modname`.
 
 ### add_decimate(ref, modname)
+Adds the decimate modifier to the `ref` object, and names it `modname`.
 
 ### add_edge_split(ref, modname)
+Adds the edge split modifier to the `ref` object, and names it `modname`.
 
 ### add_mask(ref, modname)
+Adds the mask modifier to the `ref` object, and names it `modname`.
 
 ### add_mirror(ref, modname)
+Adds the mirror modifier to the `ref` object, and names it `modname`.
 
 ### add_multires(ref, modname)
+Adds the multiresolution modifier to the `ref` object, and names it `modname`.
 
 ### add_remesh(ref, modname)
+Adds the remesh modifier to the `ref` object, and names it `modname`.
 
 ### add_screw(ref, modname)
 
