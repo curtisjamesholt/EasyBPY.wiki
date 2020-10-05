@@ -23,25 +23,25 @@
 ### add_uv_project(ref, modname)
 
 ### add_uv_warp(ref, modname)
-Adds the add uv warp modifier to the ref object, and names it `modname`.
+Adds the uv warp modifier to the `ref` object, and names it `modname`.
 
 ### add_vertex_weight_edit(ref, modname)
-Adds the vertex weight edit modifier to the ref object, and names it `modname`.
+Adds the vertex weight edit modifier to the `ref` object, and names it `modname`.
 
 ### add_vertex_weight_mix(ref, modname)
-Adds the vertex weight mix modifier to the ref object, and names it `modname`.
+Adds the vertex weight mix modifier to the `ref` object, and names it `modname`.
 
 ### add_vertex_weight_proximity(ref, modname)
-Adds the vertex weight proximity modifier to the ref object, and names it `modname`.
+Adds the vertex weight proximity modifier to the `ref` object, and names it `modname`.
 
 ### add_array(ref, modname)
-Adds the array modifier to the ref object, and names it `modname`.
+Adds the array modifier to the `ref` object, and names it `modname`.
 
 ### add_bevel(ref, modname)
-Adds the bevel modifier to the ref object, and names it `modname`.
+Adds the bevel modifier to the `ref` object, and names it `modname`.
 `
 ### add_boolean(ref, modname)
-Adds the bevel modifier to the ref object, and names it `modname`.
+Adds the bevel modifier to the `ref` object, and names it `modname`.
 
 ### add_build(ref, modname)
 
