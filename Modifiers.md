@@ -71,44 +71,64 @@ Adds the multiresolution modifier to the `ref` object, and names it `modname`.
 Adds the remesh modifier to the `ref` object, and names it `modname`.
 
 ### add_screw(ref, modname)
+Adds the screw modifier to the `ref` object, and names it `modname`.
 
 ### add_skin(ref, modname)
+Adds the skin modifier to the `ref` object, and names it `modname`.
 
 ### add_solidify(ref, modname)
+Adds the solidify modifier to the `ref` object, and names it `modname`.
 
 ### add_subsurf(ref, modname)
+Adds the subdivision surface modifier to the `ref` object, and names it `modname`.
 
 ### add_triangulate(ref, modname)
+Adds the triangulate modifier to the `ref` object, and names it `modname`.
 
 ### add_weld(ref, modname)
+Adds the weld modifier to the `ref` object, and names it `modname`.
 
 ### add_wireframe(ref, modname)
+Adds the wireframe modifier to the `ref` object, and names it `modname`.
 
 ### add_armature(ref, modname)
+Adds the armature modifier to the `ref` object, and names it `modname`.
 
 ### add_cast(ref, modname)
+Adds the cast modifier to the `ref` object, and names it `modname`.
 
 ### add_curve(ref, modname)
+Adds the curve modifier to the `ref` object, and names it `modname`.
 
 ### add_displace(ref, modname)
+Adds the displace modifier to the `ref` object, and names it `modname`.
 
 ### add_hook(ref, modname)
+Adds the hook modifier to the `ref` object, and names it `modname`.
 
 ### add_laplacian_deform(ref, modname)
+Adds the laplacian deform modifier to the `ref` object, and names it `modname`.
 
 ### add_lattice(ref, modname)
+Adds the lattice modifier to the `ref` object, and names it `modname`.
 
 ### add_mesh_deform(ref, modname)
+Adds the mesh deform modifier to the `ref` object, and names it `modname`.
 
 ### add_shrinkwrap(ref, modname)
+Adds the shrinkwarp modifier to the `ref` object, and names it `modname`.
 
 ### add_simple_deform(ref, modname)
+Adds the simple deform modifier to the `ref` object, and names it `modname`.
 
 ### add_smooth(ref, modname)
+Adds the smooth modifier to the `ref` object, and names it `modname`.
 
 ### add_corrective_smooth(ref, modname)
+Adds the corrective smooth modifier to the `ref` object, and names it `modname`.
 
 ### add_laplacian_deform(ref, modname)
+
 
 ### add_surface_deform(ref, modname)
 
