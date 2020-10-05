@@ -127,10 +127,11 @@ Adds the smooth modifier to the `ref` object, and names it `modname`.
 ### add_corrective_smooth(ref, modname)
 Adds the corrective smooth modifier to the `ref` object, and names it `modname`.
 
-### add_laplacian_deform(ref, modname)
-
+### add_laplacian_smooth(ref, modname)
+Adds the lapalacian smooth modifier to the `ref` object, and names it `modname`.
 
 ### add_surface_deform(ref, modname)
+Adds the surface deform modifier to the `ref` object, and names it `modname`.
 
 ### add_warp(ref, modname)
 
