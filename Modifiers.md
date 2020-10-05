@@ -47,7 +47,7 @@ Adds the array modifier to the `ref` object, and names it `modname`.
 Adds the bevel modifier to the `ref` object, and names it `modname`.
 `
 ### add_boolean(ref, modname)
-Adds the bevel modifier to the `ref` object, and names it `modname`.
+Adds the boolean modifier to the `ref` object, and names it `modname`.
 
 ### add_build(ref, modname)
 Adds the build modifier to the `ref` object, and names it `modname`.
