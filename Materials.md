@@ -16,7 +16,7 @@ Get the `ref` material (expecting a string) and return a reference to it.
 Adds material `matname` to an object with `ref`
 
 ### remove_material_from_object(ref, matname)
-
+Removes the material `matname` from the `ref` object
 
 ### remove_material(ref, matname)
 
