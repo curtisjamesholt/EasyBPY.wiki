@@ -25,9 +25,10 @@
 ### add_uv_warp(ref, modname)
 
 ### add_vertex_weight_edit(ref, modname)
+Adds the vertex weight edit modifier to the ref object, and names it modname.
 
 ### add_vertex_weight_mix(ref, modname)
-
+Adds the vertex weight mix modifier to the ref object, and names it modname.
 ### add_vertex_weight_proximity(ref, modname)
 
 ### add_array(ref, modname)
