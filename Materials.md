@@ -7,7 +7,7 @@ Creates a material with an appropriate `name`.
 Returns a true or false value depending on if the `ref` material exists.
 
 ### delete_material(name)
-Deletes the provided ref Material.
+Deletes the provided `ref` material.
 
 ### get_material(name)
 Get the `ref` material (expecting a string) and return a reference to it.
@@ -16,6 +16,7 @@ Get the `ref` material (expecting a string) and return a reference to it.
 Adds material `matname` to an object with `ref`
 
 ### remove_material_from_object(ref, matname)
+
 
 ### remove_material(ref, matname)
 
@@ -26,3 +27,4 @@ Returns a list of all material in the file, provided by bpy.data.materials.
 Get the `ref` object (expecting a string) and return a list of all materials from it
 
 ### get_material_names_from_object(ref)
+Returns a list of all material from the `ref` object
