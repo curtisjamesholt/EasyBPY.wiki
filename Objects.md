@@ -76,6 +76,18 @@ The equivalent of calling `bpy.ops.object.select_all(action='INVERT')`.
 
 ***
 
+## Conversions
+### convert_to_mesh(ref)
+Converts the given `ref` object to a mesh type.
+
+### convert_to_grease_pencil(ref)
+Converts the given `ref` object to a grease pencil type.
+
+### convert_to_curve(ref)
+Converts the given `ref` object to a curve type.
+
+***
+
 ## Select All Types
 
 ### select_all_meshes()
