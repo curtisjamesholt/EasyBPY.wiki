@@ -1,11 +1,18 @@
 # Modifiers
-[ needs improvement ]
 ## General Modifier Functions
 ### add_modifier(ref, name, id)
 
-### get_modifier(obj, name)
+### get_modifier(ref, name)
+Returns a reference to the modifier of the given `name` from the `ref` object.
 
 ### remove_modifier(ref, name)
+Removes the modifier `name` from the `ref` object.
+
+### apply_all_modifiers(ref)
+Applies all of the modifiers in the modifier stack of the given `ref` object.
+
+Convenience functions:
+* apply_modifiers(ref)
 
 ***
 
