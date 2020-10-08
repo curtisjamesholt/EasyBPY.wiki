@@ -183,7 +183,7 @@ Creates and returns a bezier curve object.
 Convenience functions:
 * create_bezier
 
-### create_circle()
+### create_circle_curve()
 Creates and returns a circle curve object.
 
 ### create_nurbs_curve()
