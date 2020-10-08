@@ -74,6 +74,12 @@ Finds all objects with modifiers and sets their selection state to true.
 ### invert_selection()
 The equivalent of calling `bpy.ops.object.select_all(action='INVERT')`.
 
+### get_bounding_box(ref)
+Returns the bounding box of an object.
+
+### get_bounding_box_corners(ref)
+Returns the global coordinates of the corners of the bounding box of an object.
+
 ***
 
 ## Conversions
