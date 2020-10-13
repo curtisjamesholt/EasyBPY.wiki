@@ -65,6 +65,18 @@ Returns a true or false value depending on if the `ref` object exists.
 ### rename_object(obj, newname)
 Renames the `obj` object to `newname`.
 
+### get_parent(ref)
+Returns the parent of the `ref` object.
+
+### get_children(ref)
+Returns the children of the `ref` object.
+
+### set_parent(child, parent)
+Sets `parent` to be the parent object of `child`.
+
+### clear_parent(ref, keep_location)
+Clears the parent of the `ref` object. `keep_location` decides whether to maintain the global position of the object.
+
 ### get_objects_with_modifiers()
 Returns a list of all objects that have modifiers attached to them.
 
