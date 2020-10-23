@@ -18,10 +18,13 @@ Convenience functions:
 * get_selected_object()
 * selected_object()
 * ao()
-* so()
+
 
 ### get_selected_objects()
 Returns a list of all selected objects, contained within `bpy.context.selected_objects`.
+
+Convenience functions:
+* so()
 
 ### get_all_objects()
 Returns a list of all objects in the file, provided by `bpy.data.objects`.
@@ -54,10 +57,20 @@ Takes a list of objects (`objlist`), deletes all of them.
 Creates an instance of the `ref` object, gives it the name `newname` and moves it to the `col` collection (if provided).
 
 ### get_object(ref)
-Get the `ref` object (expecting a string) and return a reference to it.
+Get the `ref` object (can also be string name) and return a reference to it.
+Works on single object. For multiple objects, use get_objects().
+Will provide active object if reference not provided.
 
 Convenience functions:
 - get_obj(ref)
+
+### get_objects(ref)
+Get reference to the list of objects. Will return a list of objects even if single object reference is passed.
+'ref' can be None, object, string name, list of names or list of objects.
+Will provide list of all selected objects if reference is not provided.
+
+Convenience functions:
+- get_objs(ref)
 
 ### object_exists(ref)
 Returns a true or false value depending on if the `ref` object exists.
