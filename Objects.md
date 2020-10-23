@@ -66,7 +66,7 @@ Convenience functions:
 
 ### get_objects(ref)
 Get reference to the list of objects. Will return a list of objects even if single object reference is passed.
-'ref' can be None, object, string name, list of names or list of objects.
+`ref` can be None, object, string name, list of names or list of objects.
 Will provide list of all selected objects if reference is not provided.
 
 Convenience functions:
