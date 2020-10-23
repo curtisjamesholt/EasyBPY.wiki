@@ -44,76 +44,86 @@ Applies the rotation and scale of the object. The equivalent of calling `bpy.ops
 ***
 
 ## Translations
-### translate_vector(ref, vec)
+### translate_vector(vec, ref)
+Translates objects by given vector in global coordinates
 
-### translate_along_axis(ref, val, axis)
-
-Convenience functions:
-* move_along_axis(ref, val, axis)
-
-### translate_along_x(ref, val)
+### translate_along_axis(val, axis, ref)
+Translates `ref` objects by `val` along global `axis` specified with a list of 3 values.
 
 Convenience functions:
-* move_along_x(ref, val)
+* move_along_axis(val, axis, ref)
 
-### translate_along_y(ref, val)
-
-Convenience functions:
-* move_along_y(ref, val)
-
-### translate_along_z(ref, val)
+### translate_along_x(val, ref)
 
 Convenience functions:
-* move_along_z(ref, val)
+* move_along_x(val, ref)
+* translate_along_global_x(val, ref)
+* move_along_global_x(val, ref)
+* translate_in_x(val, ref)
+* move_in_x(val, ref)
 
-### translate_along_global_x(ref, val)
-
-Convenience functions:
-* move_along_global_x(ref, val)
-
-### translate_along_global_y(ref, val)
-
-Convenience functions:
-* move_along_global_y(ref, val)
-
-### translate_along_global_z(ref, val)
+### translate_along_y(val, ref)
 
 Convenience functions:
-* move_along_global_z(ref, val)
+* move_along_y(val, ref)
+* translate_along_global_y(val, ref)
+* move_along_global_y(val, ref)
+* translate_in_y(val, ref)
+* move_in_y(val, ref)
 
-### translate_along_local_x(ref, val)
-
-Convenience functions:
-* move_along_local_x(ref, val)
-
-### translate_along_local_y(ref, val)
-
-Convenience functions:
-* move_along_local_y(ref, val)
-
-### translate_along_local_z(ref, val)
+### translate_along_z(val, ref)
 
 Convenience functions:
-* move_along_local_z(ref, val)
+* move_along_z(val, ref)
+* translate_along_global_z(val, ref)
+* move_along_global_z(val, ref)
+* translate_in_z(val, ref)
+* move_in_z(val, ref)
+
+### translate_along_local_axis(val, axis, ref)
+
+### translate_along_local_x(val, ref)
+
+Convenience functions:
+* move_along_local_x(val, ref)
+
+### translate_along_local_y(val, ref)
+
+Convenience functions:
+* move_along_local_y(val, ref)
+
+### translate_along_local_z(val, ref)
+
+Convenience functions:
+* move_along_local_z(val, ref)
 
 ***
 
 ## Rotations
-### rotate_vector(ref, vec)
+### rotate_vector(vec, ref)
 
-### rotate_around_axis(ref, deg, axis, point)
+### rotate_around_axis(deg, axis, ref, point)
+Rotates `ref` objects by `deg` arounf global `axis` specified with a list of 3 values, about pivot `point`
 
-### rotate_around_global_x(ref, deg, point)
+### rotate_around_global_x(deg, ref, point)
 
-### rotate_around_global_y(ref, deg, point)
+Convenience functions:
+* rotate_around_x(deg, ref, point)
+* rotate_in_x(deg, ref, point)
 
-### rotate_around_global_z(ref, deg, point)
+### rotate_around_global_y(deg, ref, point)
 
-### rotate_around_x(ref, deg, point)
+Convenience functions:
+* rotate_around_y(deg, ref, point)
+* rotate_in_y(deg, ref, point)
 
-### rotate_around_y(ref, deg, point)
+### rotate_around_global_z(deg, ref, point)
 
-### rotate_around_z(ref, deg, point)
+Convenience functions:
+* rotate_around_z(deg, ref, point)
+* rotate_in_z(deg, ref, point)
+
+### rotate_around_local_axis(deg, axis, ref, point)
 
 ### rotate_around_local_x(ref, deg, point)
 
@@ -121,39 +131,49 @@ Convenience functions:
 
 ### rotate_around_local_z(ref, deg, point)
 
-### reverse_rotation_on_euler(rot)
-
 ***
 
 ## Scaling
-### scale_vector(ref, vec)
+Scaling functions work in local coordinates by default.
 
-### scale_uniform(ref, val, point)
+### scale_vector(vec, ref)
+Scale `ref` objects by `vec` vector (list of 3 vales) in respective local axis
 
-### scale_along_axis(ref, factor, axis, point)
+### scale_uniform(val, ref)
+Scale `ref` objects uniformly by `val` along in local axes
 
-### scale_along_x(ref, factor, point)
+### scale_along_axis(val, axis, ref, point)
+Scale `ref` objects by `vel` local `axis` specified with a list of 3 values, about pivot `point`
 
-### scale_along_y(ref, factor, point)
+### scale_along_x(val, ref, point)
 
-### scale_along_z(ref, factor, point)
+Convenience functions:
+* scale_along_local_x(val, ref, point)
+* scale_in_x(val, ref, point)
 
-### scale_along_local_x(ref, factor, point)
+### scale_along_y(val, ref, point)
+Convenience functions:
+* scale_along_local_x(val, ref, point)
+* scale_in_x(val, ref, point)
 
-### scale_along_local_y(ref, factor, point)
+### scale_along_z(val, ref, point)
+Convenience functions:
+* scale_along_local_x(val, ref, point)
+* scale_in_x(val, ref, point)
 
-### scale_along_local_z(ref, factor, point)
+### scale_along_global_axis(val, ref, point)
 
-### scale_along_global_axis(ref, factor, point)
+### scale_along_global_x(val, ref, point)
 
-### scale_along_global_x(ref, factor, point)
+### scale_along_global_y(val, ref, point)
 
-### scale_along_global_y(ref, factor, point)
+### scale_along_global_z(val, ref, point)
 
-### scale_along_global_z(ref, factor, point)
+### scale_perpendicular_to_x(val, ref, point)
+A behaviour similar to S > Shift + X
 
-### scale_perpendicular_to_x(ref, fac, point)
+### scale_perpendicular_to_y(val, ref, point)
+A behaviour similar to S > Shift + Y
 
-### scale_perpendicular_to_y(ref, fac, point)
-
-### scale_perpendicular_to_z(ref, fac, point)
+### scale_perpendicular_to_z(val, ref, point)
+A behaviour similar to S > Shift + Z
