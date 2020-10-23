@@ -72,6 +72,10 @@ Will provide list of all selected objects if reference is not provided.
 Convenience functions:
 - get_objs(ref)
 
+### get_median_point_of_objects(objs)
+Will return the vector location of median point from all the list of objects.
+`objs` should be first passed through get_objects() to reduce errors.
+
 ### object_exists(ref)
 Returns a true or false value depending on if the `ref` object exists.
 
