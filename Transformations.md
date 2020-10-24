@@ -3,7 +3,7 @@
 ## Multi-Purpose Functions
 Multipurpose functions provides a range of features in one command, depending on what argument you provide them. This means the following functions can be used to both **get** and **set** transformation data on objects.
 
-### location(ref = None, loc = None)
+### location(ref, loc)
 
 This function is used to set or get the location of a provided object. 
 * If only `ref` is provided, it will return the location of the object.
@@ -17,7 +17,7 @@ This function is used to set or get the location of a provided object.
 
 **Returns** : None | Vector Location
 
-### rotation(ref = None, rot = None)
+### rotation(ref, rot)
 This function is used to set or get the rotation of a provided object.
 * If only `ref` is provided, it will return the rotation of the object.
 * If both `ref` and `rot` are provided, then it will set the euler rotation of the object to the rotation provided (expects a list of 3 values for X, Y and Z).
@@ -30,7 +30,7 @@ This function is used to set or get the rotation of a provided object.
 
 **Returns** : None | Euler Rotation
 
-### scale(ref = None, scale = None)
+### scale(ref, scale)
 * If only `ref` is provided, it will return the scale of the object.
 * If both `ref` and `scale` are provided, then it will set the scale of the object to the scale provided (expects a list of 3 values for X, Y and Z).
 * If only `scale` is provided, then it will set the scale of the actively selected object (found with `active_object()`) to the provided scale.
