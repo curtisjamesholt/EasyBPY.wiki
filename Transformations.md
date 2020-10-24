@@ -3,25 +3,44 @@
 ## Multi-Purpose Functions
 Multipurpose functions provides a range of features in one command, depending on what argument you provide them. This means the following functions can be used to both **get** and **set** transformation data on objects.
 
-### location(obj, loc)
+### location(ref = None, loc = None)
+
 This function is used to set or get the location of a provided object. 
-* If only `obj` is provided, it will return the location of the object.
-* If both `obj` and `loc` are provided, then it will set the location of the object to the location provided (expects a list of 3 values for X, Y and Z).
+* If only `ref` is provided, it will return the location of the object.
+* If both `ref` and `loc` are provided, then it will set the location of the object to the location provided (expects a list of 3 values for X, Y and Z).
 * If only `loc` is provided, then it will set the location of the actively selected object (found with `active_object()`) to the provided location.
 * If no arguments are provided, then it will get the location of the actively selected object (found with `active_object()`).
 
-### rotation(obj, rot)
+**Parameters** :
++ **ref** (String Name| Reference) : Object reference
++ **loc** (Vector) : Coordinates of point in global space represented by list of 3 values
+
+**Returns** : None | Vector Location
+
+### rotation(ref = None, rot = None)
 This function is used to set or get the rotation of a provided object.
-* If only `obj` is provided, it will return the rotation of the object.
-* If both `obj` and `rot` are provided, then it will set the euler rotation of the object to the rotation provided (expects a list of 3 values for X, Y and Z).
+* If only `ref` is provided, it will return the rotation of the object.
+* If both `ref` and `rot` are provided, then it will set the euler rotation of the object to the rotation provided (expects a list of 3 values for X, Y and Z).
 * If only `rot` is provided, then it will set the euler rotation of the actively selected object (found with `active_object()`) to the provided rotation.
 * If no arguments are provided, then it will get the euler rotation of the actively selected object (found with `active_object()`).
 
-### scale(obj, scale)
-* If only `obj` is provided, it will return the scale of the object.
-* If both `obj` and `scale` are provided, then it will set the scale of the object to the scale provided (expects a list of 3 values for X, Y and Z).
+**Parameters** :
++ **ref** (String Name| Reference) : Object reference
++ **rot** (Euler) : Euler rotation to be assigned to object 
+
+**Returns** : None | Euler Rotation
+
+### scale(ref = None, scale = None)
+* If only `ref` is provided, it will return the scale of the object.
+* If both `ref` and `scale` are provided, then it will set the scale of the object to the scale provided (expects a list of 3 values for X, Y and Z).
 * If only `scale` is provided, then it will set the scale of the actively selected object (found with `active_object()`) to the provided scale.
 * If no arguments are provided, then it will get the scale of the actively selected object (found with `active_object()`).
+
+**Parameters** :
++ **ref** (String Name| Reference) : Object reference
++ **scale** (Vector) : Scaling Vector
+
+**Returns** : None | Vector Scale
 
 ***
 
