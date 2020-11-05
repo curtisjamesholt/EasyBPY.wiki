@@ -33,7 +33,7 @@ A list of all functions currently available, as well as contributors to the proj
 * [Render Settings](https://github.com/curtisjamesholt/EasyBPY/wiki/Render-Settings)
 * [Scenes](https://github.com/curtisjamesholt/EasyBPY/wiki/Scenes)
 * [Text Files](https://github.com/curtisjamesholt/EasyBPY/wiki/Text-Files)
-* [Textures](https://github.com/curtisjamesholt/EasyBPY/wiki/Textures)
+* [Textures and Images](https://github.com/curtisjamesholt/EasyBPY/wiki/Textures)
 * [Transformations](https://github.com/curtisjamesholt/EasyBPY/wiki/Transformations)
 * [Vertex Groups](https://github.com/curtisjamesholt/EasyBPY/wiki/Vertex-Groups)
 * [Visibility](https://github.com/curtisjamesholt/EasyBPY/wiki/Visibility)
