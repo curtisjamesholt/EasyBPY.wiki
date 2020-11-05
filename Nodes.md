@@ -14,7 +14,10 @@ Convenience functions:
 
 ### get_node_links(matref)
 
-### create_node_link(matref, point1, point2)
+### create_node_link(point1, point2)
+
+Convenience functions:
+* create_link(point1, point2)
 
 ***
 
