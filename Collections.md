@@ -42,3 +42,5 @@ Convenience functions:
 ### get_object_collections(ref)
 
 ### collection_exists(ref)
+
+### organize_outliner()
