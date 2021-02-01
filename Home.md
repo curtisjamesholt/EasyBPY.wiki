@@ -23,6 +23,7 @@ A list of all functions currently available, as well as contributors to the proj
 * [Animation and Keyframes](https://github.com/curtisjamesholt/EasyBPY/wiki/Animation-and-Keyframes)
 * [Collections](https://github.com/curtisjamesholt/EasyBPY/wiki/Collections)
 * [Common Workflow Functions](https://github.com/curtisjamesholt/EasyBPY/wiki/Common-Workflow-Functions)
+* [Constraints](https://github.com/curtisjamesholt/EasyBPY/wiki/Constraints)
 * [Drivers](https://github.com/curtisjamesholt/EasyBPY/wiki/Drivers)
 * [Lighting](https://github.com/curtisjamesholt/EasyBPY/wiki/Lighting)
 * [Materials](https://github.com/curtisjamesholt/EasyBPY/wiki/Materials)
