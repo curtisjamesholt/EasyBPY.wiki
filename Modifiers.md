@@ -8,6 +8,9 @@ Returns a reference to the modifier of the given `name` from the `ref` object.
 ### remove_modifier(ref, name)
 Removes the modifier `name` from the `ref` object.
 
+### remove_modifiers(ref)
+Removes all modifiers from the ref object/s.
+
 ### apply_all_modifiers(ref)
 Applies all of the modifiers in the modifier stack of the given `ref` object.
 
